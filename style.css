@@ -1,0 +1,138 @@
+:root {
+  /*defines global css variables; anything inside can be reused everywhere*/
+  --secondary: rgb(100, 100, 100);
+  --danger: rgb(220, 50, 50);
+  --green: green;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(15, 23, 42);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)),
+    url("d3.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.subtitle {
+  text-align: center;
+  color: whitesmoke;
+  margin-bottom: 25px;
+}
+
+.form-card,
+.output-card,
+.button-group {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-card input {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  border-radius: 25px;
+  border: none;
+}
+
+.form-card {
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 10px 10px 5px;
+  background-color: rgb(51, 67, 103);
+
+}
+
+.form-card h2 {
+  color: white;
+}
+
+button {
+  padding: 10px 14px;
+  margin: 6px 6px 0 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #2d6cdf;
+  color: white;
+  font-size: 15px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 5px;
+}
+
+.btnAddDessert {
+  background-color: #2d6cdf;
+  color: white;
+}
+
+.btnAddDessert:hover {
+  background-color: var(--green);
+  color: white;
+}
+
+
+button:hover {
+  background-color: #1e56b5;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  box-shadow: 10px 10px 5px;
+  background-color: rgb(1, 7, 100);
+
+}
+
+.output-card {
+  min-height: 180px;
+  box-shadow: 10px 10px 5px;
+  background-color: rgb(51, 67, 103);
+
+
+}
+
+.output-card h2 {
+  color: white;
+}
+
+.output-item {
+  background-color: #f9fafb;
+  border-left: 4px solid #2d6cdf;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  box-shadow: 10px 10px 10px;
+}
+
+.code-note {
+  background-color: #fff4d6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
