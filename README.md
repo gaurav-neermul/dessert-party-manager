@@ -5,7 +5,7 @@ A responsive web application built with **HTML, CSS, and Vanilla JavaScript** th
 
 🌐 **Website is Live At:**
 
-**https://gaurav-wb.github.io/Dessert-Party-Manager/**
+**https://gaurav-neermul.github.io/dessert-party-manager/**
 
 
 ---
@@ -229,7 +229,7 @@ A useful concept for beginners learning JavaScript.
 Clone the repository:
 
 ```bash
-git clone https://github.com/Gaurav-WB/Dessert-Party-Manager.git
+git clone https://github.com/gaurav-neermul/dessert-party-manager.git
 ```
 
 Move into the project folder:
@@ -307,7 +307,7 @@ This project is licensed under the **MIT License**.
 
 **Gaurav Neermul**
 
-- GitHub: https://github.com/gaurav-wb
+- GitHub: https://github.com/gaurav-neermul
 - LinkedIn: https://www.linkedin.com/in/gaurav-neermul-ng/
 
 ---
